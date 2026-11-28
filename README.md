@@ -30,4 +30,4 @@ Ready to optimize your system? Head over to the releases page to download the la
 ## Disclaimer
 
 Use this script at your own risk. It is recommended to create a System Restore Point before applying any debloat or optimization tweaks.
-                                           
+                                            
